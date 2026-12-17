@@ -1,0 +1,4 @@
+{
+    "python.terminal.useEnvFile": true,
+    "chat.disableAIFeatures": false
+}
